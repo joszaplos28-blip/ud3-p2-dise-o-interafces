@@ -64,6 +64,22 @@ a { color: #8FA33F; }
   to   { transform: translateX(-100%); }
 }
 
+
+
+/* Texto solo para lectores de pantalla */
+.solo-lectores {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+
 /* Contenido */
 .principal { width: 1000px; margin: 0 auto; }
 
