@@ -15,6 +15,22 @@ body {
 
 a { color: #8FA33F; }
 
+/* Enlace de salto: oculto hasta que recibe el foco */
+.saltar {
+  position: absolute;
+  left: 8px;
+  top: -100px;
+  z-index: 10;
+  padding: 10px 16px;
+  background: #2B3318;
+  color: #ffffff;
+  font-weight: bold;
+}
+.saltar:focus { top: 8px; }
+
+
+
+
 /* Cabecera y menú */
 .cabecera {
   display: flex;
